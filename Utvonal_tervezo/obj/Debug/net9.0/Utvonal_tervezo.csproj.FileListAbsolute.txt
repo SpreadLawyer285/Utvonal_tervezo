@@ -1,0 +1,14 @@
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/bin/Debug/net9.0/Utvonal_tervezo
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/bin/Debug/net9.0/Utvonal_tervezo.deps.json
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/bin/Debug/net9.0/Utvonal_tervezo.runtimeconfig.json
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/bin/Debug/net9.0/Utvonal_tervezo.dll
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/bin/Debug/net9.0/Utvonal_tervezo.pdb
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.AssemblyInfoInputs.cache
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.AssemblyInfo.cs
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.csproj.CoreCompileInputs.cache
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.dll
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/refint/Utvonal_tervezo.dll
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.pdb
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/Utvonal_tervezo.genruntimeconfig.cache
+/Users/beni/Documents/Suli/utvonal_c#/Utvonal_tervezo/Utvonal_tervezo/obj/Debug/net9.0/ref/Utvonal_tervezo.dll
